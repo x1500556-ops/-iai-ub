@@ -1,0 +1,8 @@
+{
+  "name": "Workbench Hub",
+  "description": "Organize and launch developer tools, curated directories, local AI runners, and interactive UI sandboxes in one workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
